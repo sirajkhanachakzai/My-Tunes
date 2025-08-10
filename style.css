@@ -1,0 +1,318 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Josefin Sans', sans-serif;
+  }
+  
+  body {
+    scroll-behavior: smooth;
+  }
+  
+  html {
+    font-size: 62.5%;
+  }
+  
+  .navbar {
+    background-color: #270082;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .logo {
+    font-size: 2rem;
+    font-weight: 900;
+    padding: 1.5rem;
+  }
+  
+  .logo > h1 {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 650;
+    margin-left: 8rem;
+  }
+  
+  .nav-links {
+    display: flex;
+    padding: 1rem;
+    font-size: 2rem;
+  }
+  
+  .nav-links > h3 {
+    padding: 2rem;
+    margin-right: 5rem;
+  }
+  
+  .hero {
+    background-image: url(images/music.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: 50%;
+    color: white;
+  }
+  
+  .hero > h1 {
+    font-size: 15rem;
+    text-align: center;
+    padding-top: 35rem;
+  }
+  
+  .hero > h3 {
+    font-size: 5rem;
+    text-align: center;
+    padding: 5rem;
+  }
+  
+  .hero > p {
+    font-size: 3rem;
+    text-align: center;
+    padding: 3rem;
+    padding-bottom: 30rem;
+  }
+  
+  .music-section {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .music-info {
+    background-color: #281154;
+    color: white;
+    padding-bottom: 50rem;
+    text-align: center;
+  }
+  
+  .music-info > h2 {
+    font-size: 8rem;
+    padding-top: 10rem;
+  }
+  
+  .music-info > h3 {
+    font-size: 3rem;
+    padding: 2rem;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  .music-info > p {
+    font-size: 2rem;
+    padding: 3rem;
+    font-family: 'Roboto', sans-serif;
+    padding-bottom: 8rem;
+  }
+  
+  .music-info > h6 {
+    font-size: 2rem;
+    padding: 5rem;
+    font-weight: 100;
+  }
+  
+  /* Centered CTA Buttons */
+  .cta-btn {
+    background-color: #281154;
+    padding: 1rem 2rem;
+    color: white;
+    font-size: 2rem;
+    display: block;
+    margin: 2rem auto;
+    cursor: pointer;
+  }
+  
+  .music-info > .cta-btn {
+    background-color: red;
+    font-size: 2.5rem;
+  }
+  
+   
+  .video-info {
+    background-color: #f9f6ff;
+    text-align: center;
+  }
+  
+  .video-info > h3 {
+    font-size: 4rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 500;
+    margin-top: -30rem;
+  }
+  
+  .video-info > p {
+    font-size: 3rem;
+    padding: 5rem;
+  }
+  
+  .image-centre,
+  .mac-image {
+    display: block;
+    margin: auto;
+  }
+  
+  .image-centre {
+    position: relative;
+    bottom: 40rem;
+  }
+  
+  .video-info > .cta-btn {
+    background-color: #281154;
+  }
+  
+  .video-info > .cta-btn:hover {
+    background-color: black;
+  }
+  
+  .entertainment-info {
+    background-image: url(images/party.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-align: center;
+  }
+  
+  .entertainment-info > h3 {
+    font-size: 4rem;
+    padding-top: 30rem;
+  }
+  
+  .entertainment-info > p {
+    font-size: 3rem;
+    padding-top: 3rem;
+    padding-bottom: 25rem;
+  }
+  
+  .gift-card-section {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 8rem;
+    padding-bottom: 5rem;
+    flex-wrap: wrap;
+  }
+  
+  .gift-image > img {
+    max-width: 100%;
+    display: block;
+    margin: auto;
+  }
+  
+  .gift-details {
+    text-align: center;
+  }
+  
+  .gift-details > h2 {
+    font-size: 3rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    padding: 3rem;
+  }
+  
+  .gift-details > p {
+    font-size: 2rem;
+    width: 50rem;
+    margin: auto;
+  }
+  
+  .gift-details > h6 {
+    font-size: 2rem;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    padding: 3rem;
+  }
+  
+  li {
+    font-size: 2rem;
+    list-style: none;
+  }
+  
+  ul {
+    padding-top: 2rem;
+  }
+  
+  .footer-column > h4 {
+    font-size: 3rem;
+    padding-bottom: 2rem;
+  }
+  
+  .footer {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #281154;
+    color: #fff;
+    padding: 8rem;
+    flex-wrap: wrap;
+  }
+  
+  .footer-bottom {
+    background-color: #270082;
+    padding: 2rem;
+  }
+  
+  .footer-bottom > p {
+    font-size: 2rem;
+    color: #fff;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+  }
+  
+  /* Responsive Media Queries */
+  @media (max-width: 1035px) {
+    html {
+      font-size: 50%;
+    }
+  
+    .image-centre,
+    .mac-image {
+      width: 80rem;
+    }
+  
+    .gift-image > img {
+      width: 40rem;
+      padding-top: 5rem;
+    }
+  }
+  
+  @media (max-width: 745px) {
+    html {
+      font-size: 35%;
+    }
+  
+    .image-centre,
+    .mac-image {
+      width: 80rem;
+    }
+  
+    .gift-image > img {
+      width: 40rem;
+      padding-top: 5rem;
+    }
+  }
+  
+  @media (max-width: 533px) {
+    html {
+      font-size: 25%;
+    }
+  
+    .image-centre,
+    .mac-image {
+      width: 60rem;
+    }
+  
+    .gift-image > img {
+      width: 30rem;
+      padding-top: 10rem;
+    }
+  }
+  
+  @media (max-width: 377px) {
+    html {
+      font-size: 20%;
+    }
+  
+    .image-centre,
+    .mac-image {
+      width: 60rem;
+    }
+  
+    .gift-image > img {
+      width: 30rem;
+      padding-top: 10rem;
+    }
+  }
+  
